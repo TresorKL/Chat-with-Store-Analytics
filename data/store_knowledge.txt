@@ -1,0 +1,60 @@
+# TechMart Online Store - Knowledge Base
+
+## About Us
+TechMart is an online electronics and accessories store. We offer a wide range of products
+including smartphones, laptops, audio equipment, smart home devices, and accessories.
+Customer service is available Monday–Friday, 9am–6pm EST.
+Contact: support@techmart.com | 1-800-555-0199
+
+## Shipping Policy
+- Standard Shipping: 5–7 business days — FREE on orders over $50, otherwise $5.99
+- Expedited Shipping: 2–3 business days — $12.99
+- Overnight Shipping: Next business day (order by 2pm EST) — $24.99
+- International Shipping: 10–21 business days — rates calculated at checkout
+- Orders placed before 2pm EST on business days ship same day.
+- A tracking number is emailed once the order ships.
+
+## Return Policy
+- Items can be returned within 30 days of delivery for a full refund.
+- Items must be in original condition and packaging.
+- Opened software, digital downloads, and gift cards are non-refundable.
+- To initiate a return, email support@techmart.com with your order number.
+- Refunds are processed within 5–7 business days after we receive the item.
+- We cover return shipping for defective or incorrect items.
+
+## Warranty
+- All products include the manufacturer's warranty.
+- Extended warranty plans (1 or 2 years) are available at checkout for eligible products.
+- For warranty claims, contact the manufacturer directly or reach our support team.
+
+## Payment Methods
+- Accepted: Visa, MasterCard, American Express, PayPal, Apple Pay, Google Pay
+- Buy Now Pay Later: Available via Klarna (select items over $100)
+- All transactions are secured with 256-bit SSL encryption.
+
+## Order Management
+- Orders can be cancelled within 1 hour of placement if not yet shipped.
+- To modify an order, contact support immediately — changes are not guaranteed.
+- Order status can be tracked via the confirmation email link or your account dashboard.
+
+## Loyalty Program
+- Earn 1 point per $1 spent. 100 points = $1 reward credit.
+- Points expire after 12 months of account inactivity.
+- Double points on purchases during promotional events.
+- Refer a friend and earn 500 bonus points when they make their first purchase.
+
+## Frequently Asked Questions
+Q: Can I pick up my order in store?
+A: No, TechMart is an online-only store. We do not have physical retail locations.
+
+Q: Do you price match?
+A: Yes, we price match verified competitors within 14 days of purchase. Contact support with proof.
+
+Q: Is my personal data safe?
+A: Yes. We never sell customer data. See our full Privacy Policy at techmart.com/privacy.
+
+Q: Can I change my delivery address after ordering?
+A: Only if the order hasn't shipped yet. Contact support immediately.
+
+Q: Do you sell refurbished products?
+A: Yes. Refurbished items are clearly labeled, tested, and include a 90-day warranty.

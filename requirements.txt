@@ -1,0 +1,21 @@
+# Core framework
+streamlit>=1.43.0
+
+# LangChain stack
+langchain>=0.3.0
+langchain-community>=0.3.0
+langgraph>=0.3.0
+
+# LLM provider
+langchain-openai>=0.3.0
+
+# MySQL driver
+pymysql>=1.1.0
+sqlalchemy>=2.0.0
+cryptography>=42.0.0
+
+# Web search
+ddgs>=9.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
